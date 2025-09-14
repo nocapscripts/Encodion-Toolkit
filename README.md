@@ -1,6 +1,6 @@
 # 🔐 Encodion Toolkit
 
-![Encodion Banner](https://imgur.com/Ptt00Si)
+![Encodion Banner](https://imgur.com/Ptt00Si.jpg)
 
 **Encodion Toolkit** is a powerful C# console application for encoding, decoding, and hashing text in multiple formats.  
 It’s designed as a lightweight yet feature-rich tool for developers, security researchers, and enthusiasts who need quick data transformations.
