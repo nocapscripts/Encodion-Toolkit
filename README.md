@@ -31,7 +31,7 @@ It’s designed as a lightweight yet feature-rich tool for developers, security 
   - Save results as TXT or JSON
   - Verify string against hash
 
-- **Hash & Base Generate feature**
+- **Seperated Hash & Base Generate feature**
   - Base64 generator
   - Decimal generator (COMING SOON)
   - Verify String against Hash
